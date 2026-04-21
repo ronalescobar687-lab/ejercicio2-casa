@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ejercicio2</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="container-fluid">
+    <div class="row">
+        
+        <div class="offcanvas-md offcanvas-start bg-primary text-white col-md-3 position-fixed vh-100 shadow" tabindex="-1" id="menuFeria" aria-labelledby="menuFeriaLabel">
+            <div class="offcanvas-header border-bottom border-light">
+                <h5 class="offcanvas-title fw-bold" id="menuFeriaLabel">Súper Feria Admin</h5>
+                <button type="button" class="btn-close btn-close-white d-md-none" data-bs-dismiss="offcanvas" data-bs-target="#menuFeria" aria-label="Cerrar"></button>
+            </div>
+            <div class="offcanvas-body flex-column">
+                <h4 class="d-none d-md-block mt-3 fw-bold mb-4">Súper Feria Admin</h4>
+                <p class="text-light opacity-75">Panel de administración de importaciones.</p>
+                </div>
+        </div>
+
+        <div class="col-md-9 offset-md-3 bg-light min-vh-100 p-4">
+            
+            <button class="btn btn-danger d-md-none mb-4 shadow" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuFeria" aria-controls="menuFeria">
+                ☰ Menú Admin
+            </button>
+
+            <h2 class="mb-4 text-dark">Mercaderia Iquique</h2>
+            <hr>
+
+            <div class="row g-4 mt-2">
+                
+                <div class="col-md-6">
+                    <div class="card bg-white shadow h-100 border-0 rounded-3">
+                        <div class="card-body p-4 text-center">
+                            <h3 class="card-title fw-bold text-dark mb-0">🧥 Chamarras</h3>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-6">
+                    <div class="card bg-white shadow h-100 border-0 rounded-3">
+                        <div class="card-body p-4 text-center">
+                            <h3 class="card-title fw-bold text-dark mb-0">👖 Buzos</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card bg-white shadow h-100 border-0 rounded-3">
+                        <div class="card-body p-4 text-center">
+                            <h3 class="card-title fw-bold text-dark mb-0">👟 Zapatillas</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="card bg-danger text-white shadow h-100 border-0 rounded-3">
+                        <div class="card-body p-4 text-center">
+                            <h3 class="card-title fw-bold mb-0">⚠️ Deudas Iquique</h3>
+                        </div>
+                    </div>
+                </div>
+
+            </div> </div> </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
